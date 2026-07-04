@@ -1,0 +1,290 @@
+﻿[
+    {
+        "id":  "t001",
+        "condition_type":  "calories_deficit",
+        "condition_value":  500,
+        "condition_operator":  "gt",
+        "tip_text":  "You are in a large calorie deficit. Keep protein high to protect muscle.",
+        "category":  "nutrition",
+        "priority":  1
+    },
+    {
+        "id":  "t002",
+        "condition_type":  "calories_surplus",
+        "condition_value":  300,
+        "condition_operator":  "gt",
+        "tip_text":  "You are above your calorie target. Balance the next meal with lean protein and veggies.",
+        "category":  "nutrition",
+        "priority":  1
+    },
+    {
+        "id":  "t003",
+        "condition_type":  "calories_goal_met",
+        "condition_value":  0,
+        "condition_operator":  "eq",
+        "tip_text":  "Great pacing today. You are right around your calorie goal.",
+        "category":  "nutrition",
+        "priority":  2
+    },
+    {
+        "id":  "t004",
+        "condition_type":  "steps_low",
+        "condition_value":  5000,
+        "condition_operator":  "lt",
+        "tip_text":  "Steps are low today. Add a 15-minute walk after meals.",
+        "category":  "fitness",
+        "priority":  1
+    },
+    {
+        "id":  "t005",
+        "condition_type":  "steps_moderate",
+        "condition_value":  7000,
+        "condition_operator":  "eq",
+        "tip_text":  "Solid movement so far. A short evening walk can push you over target.",
+        "category":  "fitness",
+        "priority":  2
+    },
+    {
+        "id":  "t006",
+        "condition_type":  "steps_high",
+        "condition_value":  10000,
+        "condition_operator":  "gt",
+        "tip_text":  "Excellent activity level today. Focus on hydration and recovery tonight.",
+        "category":  "recovery",
+        "priority":  2
+    },
+    {
+        "id":  "t007",
+        "condition_type":  "weight_trending_down",
+        "condition_value":  0,
+        "condition_operator":  "eq",
+        "tip_text":  "Weight trend is moving down. Stay consistent with sleep and protein.",
+        "category":  "nutrition",
+        "priority":  2
+    },
+    {
+        "id":  "t008",
+        "condition_type":  "weight_trending_up",
+        "condition_value":  0,
+        "condition_operator":  "eq",
+        "tip_text":  "Weight trend is up. Review portion sizes and liquid calories.",
+        "category":  "nutrition",
+        "priority":  1
+    },
+    {
+        "id":  "t009",
+        "condition_type":  "weight_stable",
+        "condition_value":  0,
+        "condition_operator":  "eq",
+        "tip_text":  "Weight is stable. Keep habits steady and track progress weekly.",
+        "category":  "recovery",
+        "priority":  3
+    },
+    {
+        "id":  "t010",
+        "condition_type":  "streak_high",
+        "condition_value":  7,
+        "condition_operator":  "gt",
+        "tip_text":  "Strong streak. Plan tomorrow today so momentum continues.",
+        "category":  "fitness",
+        "priority":  2
+    },
+    {
+        "id":  "t011",
+        "condition_type":  "streak_broken",
+        "condition_value":  0,
+        "condition_operator":  "eq",
+        "tip_text":  "A break happened. Restart with one easy win today.",
+        "category":  "fitness",
+        "priority":  1
+    },
+    {
+        "id":  "t012",
+        "condition_type":  "workout_missed_2_days",
+        "condition_value":  2,
+        "condition_operator":  "gt",
+        "tip_text":  "No workout in 2 days. Start with a 20-minute light session.",
+        "category":  "fitness",
+        "priority":  1
+    },
+    {
+        "id":  "t013",
+        "condition_type":  "protein_low",
+        "condition_value":  70,
+        "condition_operator":  "lt",
+        "tip_text":  "Protein is low for your target. Add eggs, paneer, tofu, or Greek yogurt.",
+        "category":  "nutrition",
+        "priority":  1
+    },
+    {
+        "id":  "t014",
+        "condition_type":  "carbs_high",
+        "condition_value":  130,
+        "condition_operator":  "gt",
+        "tip_text":  "Carbs are high today. Build your next plate around protein and fiber.",
+        "category":  "nutrition",
+        "priority":  2
+    },
+    {
+        "id":  "t015",
+        "condition_type":  "fat_high",
+        "condition_value":  130,
+        "condition_operator":  "gt",
+        "tip_text":  "Dietary fat is elevated. Choose grilled over fried in your next meal.",
+        "category":  "nutrition",
+        "priority":  2
+    },
+    {
+        "id":  "t016",
+        "condition_type":  "rest_day_needed",
+        "condition_value":  4,
+        "condition_operator":  "gt",
+        "tip_text":  "You trained hard for several days. Schedule active recovery to avoid burnout.",
+        "category":  "recovery",
+        "priority":  1
+    },
+    {
+        "id":  "t017",
+        "condition_type":  "steps_low",
+        "condition_value":  4500,
+        "condition_operator":  "lt",
+        "tip_text":  "Try walking while on calls to add effortless steps.",
+        "category":  "fitness",
+        "priority":  3
+    },
+    {
+        "id":  "t018",
+        "condition_type":  "steps_moderate",
+        "condition_value":  6500,
+        "condition_operator":  "eq",
+        "tip_text":  "Nice base movement. Add stairs to finish strong.",
+        "category":  "fitness",
+        "priority":  3
+    },
+    {
+        "id":  "t019",
+        "condition_type":  "steps_high",
+        "condition_value":  12000,
+        "condition_operator":  "gt",
+        "tip_text":  "High step count achieved. Consider a mobility session tonight.",
+        "category":  "recovery",
+        "priority":  3
+    },
+    {
+        "id":  "t020",
+        "condition_type":  "calories_deficit",
+        "condition_value":  700,
+        "condition_operator":  "gt",
+        "tip_text":  "Deficit is very high. Avoid under-fueling for multiple days in a row.",
+        "category":  "recovery",
+        "priority":  1
+    },
+    {
+        "id":  "t021",
+        "condition_type":  "calories_surplus",
+        "condition_value":  600,
+        "condition_operator":  "gt",
+        "tip_text":  "Large surplus today. Balance tomorrow with activity and mindful choices.",
+        "category":  "fitness",
+        "priority":  2
+    },
+    {
+        "id":  "t022",
+        "condition_type":  "protein_low",
+        "condition_value":  60,
+        "condition_operator":  "lt",
+        "tip_text":  "Front-load protein at breakfast for better daily totals.",
+        "category":  "nutrition",
+        "priority":  2
+    },
+    {
+        "id":  "t023",
+        "condition_type":  "carbs_high",
+        "condition_value":  140,
+        "condition_operator":  "gt",
+        "tip_text":  "Swap refined snacks with fruit and nuts for steadier energy.",
+        "category":  "nutrition",
+        "priority":  3
+    },
+    {
+        "id":  "t024",
+        "condition_type":  "fat_high",
+        "condition_value":  150,
+        "condition_operator":  "gt",
+        "tip_text":  "Watch hidden fats in dressings and fried add-ons.",
+        "category":  "nutrition",
+        "priority":  3
+    },
+    {
+        "id":  "t025",
+        "condition_type":  "workout_missed_2_days",
+        "condition_value":  2,
+        "condition_operator":  "eq",
+        "tip_text":  "Book your workout time like an appointment to stay accountable.",
+        "category":  "fitness",
+        "priority":  2
+    },
+    {
+        "id":  "t026",
+        "condition_type":  "streak_high",
+        "condition_value":  14,
+        "condition_operator":  "gt",
+        "tip_text":  "Impressive consistency. Rotate intensity to keep progress sustainable.",
+        "category":  "recovery",
+        "priority":  2
+    },
+    {
+        "id":  "t027",
+        "condition_type":  "rest_day_needed",
+        "condition_value":  5,
+        "condition_operator":  "gt",
+        "tip_text":  "You have several hard sessions stacked. Prioritize sleep and hydration.",
+        "category":  "hydration",
+        "priority":  2
+    },
+    {
+        "id":  "t028",
+        "condition_type":  "weight_stable",
+        "condition_value":  0,
+        "condition_operator":  "eq",
+        "tip_text":  "Stable weight can be a win. Track waist and performance too.",
+        "category":  "fitness",
+        "priority":  3
+    },
+    {
+        "id":  "t029",
+        "condition_type":  "weight_trending_down",
+        "condition_value":  0,
+        "condition_operator":  "eq",
+        "tip_text":  "Progress looks solid. Keep resistance training in your routine.",
+        "category":  "fitness",
+        "priority":  3
+    },
+    {
+        "id":  "t030",
+        "condition_type":  "weight_trending_up",
+        "condition_value":  0,
+        "condition_operator":  "eq",
+        "tip_text":  "Upward trend detected. Reduce late-night snacking this week.",
+        "category":  "nutrition",
+        "priority":  2
+    },
+    {
+        "id":  "t031",
+        "condition_type":  "calories_goal_met",
+        "condition_value":  0,
+        "condition_operator":  "eq",
+        "tip_text":  "Goal matched well today. Maintain this consistency all week.",
+        "category":  "fitness",
+        "priority":  3
+    },
+    {
+        "id":  "t032",
+        "condition_type":  "streak_broken",
+        "condition_value":  0,
+        "condition_operator":  "eq",
+        "tip_text":  "Reset your streak now with a short walk and a balanced meal.",
+        "category":  "hydration",
+        "priority":  2
+    }
+]

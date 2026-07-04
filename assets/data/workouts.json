@@ -1,0 +1,1028 @@
+﻿{
+    "beginner":  [
+                     {
+                         "id":  "w001",
+                         "name":  "Push-Up",
+                         "muscle_group":  "Chest",
+                         "sets":  3,
+                         "reps":  "8-12",
+                         "rest_seconds":  60,
+                         "calories_per_set":  6,
+                         "instructions":  [
+                                              "Set up your body alignment for Push-Up with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "push_up_demo"
+                     },
+                     {
+                         "id":  "w002",
+                         "name":  "Incline Push-Up",
+                         "muscle_group":  "Chest",
+                         "sets":  3,
+                         "reps":  "10-12",
+                         "rest_seconds":  60,
+                         "calories_per_set":  9,
+                         "instructions":  [
+                                              "Set up your body alignment for Incline Push-Up with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "incline_push_up_demo"
+                     },
+                     {
+                         "id":  "w003",
+                         "name":  "Dumbbell Chest Press",
+                         "muscle_group":  "Chest",
+                         "sets":  3,
+                         "reps":  "10-12",
+                         "rest_seconds":  60,
+                         "calories_per_set":  9,
+                         "instructions":  [
+                                              "Set up your body alignment for Dumbbell Chest Press with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Dumbbells",
+                         "video_placeholder":  "dumbbell_chest_press_demo"
+                     },
+                     {
+                         "id":  "w004",
+                         "name":  "Bodyweight Squat",
+                         "muscle_group":  "Legs",
+                         "sets":  3,
+                         "reps":  "12-15",
+                         "rest_seconds":  60,
+                         "calories_per_set":  9,
+                         "instructions":  [
+                                              "Set up your body alignment for Bodyweight Squat with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "bodyweight_squat_demo"
+                     },
+                     {
+                         "id":  "w005",
+                         "name":  "Goblet Squat",
+                         "muscle_group":  "Legs",
+                         "sets":  3,
+                         "reps":  "10-12",
+                         "rest_seconds":  60,
+                         "calories_per_set":  9,
+                         "instructions":  [
+                                              "Set up your body alignment for Goblet Squat with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Dumbbells",
+                         "video_placeholder":  "goblet_squat_demo"
+                     },
+                     {
+                         "id":  "w006",
+                         "name":  "Walking Lunge",
+                         "muscle_group":  "Legs",
+                         "sets":  3,
+                         "reps":  "12 each leg",
+                         "rest_seconds":  60,
+                         "calories_per_set":  7,
+                         "instructions":  [
+                                              "Set up your body alignment for Walking Lunge with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "walking_lunge_demo"
+                     },
+                     {
+                         "id":  "w007",
+                         "name":  "Glute Bridge",
+                         "muscle_group":  "Legs",
+                         "sets":  3,
+                         "reps":  "15",
+                         "rest_seconds":  60,
+                         "calories_per_set":  10,
+                         "instructions":  [
+                                              "Set up your body alignment for Glute Bridge with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "glute_bridge_demo"
+                     },
+                     {
+                         "id":  "w008",
+                         "name":  "Bent-Over Dumbbell Row",
+                         "muscle_group":  "Back",
+                         "sets":  3,
+                         "reps":  "10-12",
+                         "rest_seconds":  60,
+                         "calories_per_set":  7,
+                         "instructions":  [
+                                              "Set up your body alignment for Bent-Over Dumbbell Row with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Dumbbells",
+                         "video_placeholder":  "bent_over_dumbbell_row_demo"
+                     },
+                     {
+                         "id":  "w009",
+                         "name":  "Bird Dog",
+                         "muscle_group":  "Core",
+                         "sets":  3,
+                         "reps":  "12 each side",
+                         "rest_seconds":  60,
+                         "calories_per_set":  9,
+                         "instructions":  [
+                                              "Set up your body alignment for Bird Dog with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "bird_dog_demo"
+                     },
+                     {
+                         "id":  "w010",
+                         "name":  "Dead Bug",
+                         "muscle_group":  "Core",
+                         "sets":  3,
+                         "reps":  "12 each side",
+                         "rest_seconds":  60,
+                         "calories_per_set":  8,
+                         "instructions":  [
+                                              "Set up your body alignment for Dead Bug with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "dead_bug_demo"
+                     },
+                     {
+                         "id":  "w011",
+                         "name":  "Plank",
+                         "muscle_group":  "Core",
+                         "sets":  3,
+                         "reps":  "30 seconds",
+                         "rest_seconds":  60,
+                         "calories_per_set":  6,
+                         "instructions":  [
+                                              "Set up your body alignment for Plank with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "plank_demo"
+                     },
+                     {
+                         "id":  "w012",
+                         "name":  "Side Plank",
+                         "muscle_group":  "Core",
+                         "sets":  3,
+                         "reps":  "20 seconds each side",
+                         "rest_seconds":  60,
+                         "calories_per_set":  7,
+                         "instructions":  [
+                                              "Set up your body alignment for Side Plank with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "side_plank_demo"
+                     },
+                     {
+                         "id":  "w013",
+                         "name":  "Dumbbell Shoulder Press",
+                         "muscle_group":  "Shoulders",
+                         "sets":  3,
+                         "reps":  "10-12",
+                         "rest_seconds":  60,
+                         "calories_per_set":  10,
+                         "instructions":  [
+                                              "Set up your body alignment for Dumbbell Shoulder Press with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Dumbbells",
+                         "video_placeholder":  "dumbbell_shoulder_press_demo"
+                     },
+                     {
+                         "id":  "w014",
+                         "name":  "Lateral Raise",
+                         "muscle_group":  "Shoulders",
+                         "sets":  3,
+                         "reps":  "12-15",
+                         "rest_seconds":  60,
+                         "calories_per_set":  7,
+                         "instructions":  [
+                                              "Set up your body alignment for Lateral Raise with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Dumbbells",
+                         "video_placeholder":  "lateral_raise_demo"
+                     },
+                     {
+                         "id":  "w015",
+                         "name":  "Biceps Curl",
+                         "muscle_group":  "Arms",
+                         "sets":  3,
+                         "reps":  "12",
+                         "rest_seconds":  60,
+                         "calories_per_set":  6,
+                         "instructions":  [
+                                              "Set up your body alignment for Biceps Curl with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Dumbbells",
+                         "video_placeholder":  "biceps_curl_demo"
+                     },
+                     {
+                         "id":  "w016",
+                         "name":  "Triceps Bench Dip",
+                         "muscle_group":  "Arms",
+                         "sets":  3,
+                         "reps":  "10-12",
+                         "rest_seconds":  60,
+                         "calories_per_set":  9,
+                         "instructions":  [
+                                              "Set up your body alignment for Triceps Bench Dip with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "triceps_bench_dip_demo"
+                     },
+                     {
+                         "id":  "w017",
+                         "name":  "Jumping Jacks",
+                         "muscle_group":  "Cardio",
+                         "sets":  3,
+                         "reps":  "40 seconds",
+                         "rest_seconds":  60,
+                         "calories_per_set":  7,
+                         "instructions":  [
+                                              "Set up your body alignment for Jumping Jacks with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "jumping_jacks_demo"
+                     },
+                     {
+                         "id":  "w018",
+                         "name":  "High Knees",
+                         "muscle_group":  "Cardio",
+                         "sets":  3,
+                         "reps":  "30 seconds",
+                         "rest_seconds":  60,
+                         "calories_per_set":  7,
+                         "instructions":  [
+                                              "Set up your body alignment for High Knees with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "high_knees_demo"
+                     },
+                     {
+                         "id":  "w019",
+                         "name":  "Mountain Climbers",
+                         "muscle_group":  "Cardio",
+                         "sets":  3,
+                         "reps":  "30 seconds",
+                         "rest_seconds":  60,
+                         "calories_per_set":  9,
+                         "instructions":  [
+                                              "Set up your body alignment for Mountain Climbers with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "mountain_climbers_demo"
+                     },
+                     {
+                         "id":  "w020",
+                         "name":  "Stationary Jog",
+                         "muscle_group":  "Cardio",
+                         "sets":  3,
+                         "reps":  "2 minutes",
+                         "rest_seconds":  60,
+                         "calories_per_set":  6,
+                         "instructions":  [
+                                              "Set up your body alignment for Stationary Jog with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 60 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "stationary_jog_demo"
+                     }
+                 ],
+    "intermediate":  [
+                         {
+                             "id":  "w021",
+                             "name":  "Decline Push-Up",
+                             "muscle_group":  "Chest",
+                             "sets":  4,
+                             "reps":  "10-12",
+                             "rest_seconds":  75,
+                             "calories_per_set":  12,
+                             "instructions":  [
+                                                  "Set up your body alignment for Decline Push-Up with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "None",
+                             "video_placeholder":  "decline_push_up_demo"
+                         },
+                         {
+                             "id":  "w022",
+                             "name":  "Dumbbell Fly",
+                             "muscle_group":  "Chest",
+                             "sets":  4,
+                             "reps":  "10-12",
+                             "rest_seconds":  75,
+                             "calories_per_set":  11,
+                             "instructions":  [
+                                                  "Set up your body alignment for Dumbbell Fly with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Dumbbells",
+                             "video_placeholder":  "dumbbell_fly_demo"
+                         },
+                         {
+                             "id":  "w023",
+                             "name":  "Barbell Bench Press",
+                             "muscle_group":  "Chest",
+                             "sets":  4,
+                             "reps":  "8-10",
+                             "rest_seconds":  75,
+                             "calories_per_set":  11,
+                             "instructions":  [
+                                                  "Set up your body alignment for Barbell Bench Press with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Barbell",
+                             "video_placeholder":  "barbell_bench_press_demo"
+                         },
+                         {
+                             "id":  "w024",
+                             "name":  "Romanian Deadlift",
+                             "muscle_group":  "Back",
+                             "sets":  4,
+                             "reps":  "8-10",
+                             "rest_seconds":  75,
+                             "calories_per_set":  12,
+                             "instructions":  [
+                                                  "Set up your body alignment for Romanian Deadlift with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Barbell",
+                             "video_placeholder":  "romanian_deadlift_demo"
+                         },
+                         {
+                             "id":  "w025",
+                             "name":  "One Arm Dumbbell Row",
+                             "muscle_group":  "Back",
+                             "sets":  4,
+                             "reps":  "10 each side",
+                             "rest_seconds":  75,
+                             "calories_per_set":  8,
+                             "instructions":  [
+                                                  "Set up your body alignment for One Arm Dumbbell Row with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Dumbbells",
+                             "video_placeholder":  "one_arm_dumbbell_row_demo"
+                         },
+                         {
+                             "id":  "w026",
+                             "name":  "Lat Pull-Down",
+                             "muscle_group":  "Back",
+                             "sets":  4,
+                             "reps":  "10-12",
+                             "rest_seconds":  75,
+                             "calories_per_set":  12,
+                             "instructions":  [
+                                                  "Set up your body alignment for Lat Pull-Down with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Machine",
+                             "video_placeholder":  "lat_pull_down_demo"
+                         },
+                         {
+                             "id":  "w027",
+                             "name":  "Front Squat",
+                             "muscle_group":  "Legs",
+                             "sets":  4,
+                             "reps":  "8-10",
+                             "rest_seconds":  75,
+                             "calories_per_set":  10,
+                             "instructions":  [
+                                                  "Set up your body alignment for Front Squat with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Barbell",
+                             "video_placeholder":  "front_squat_demo"
+                         },
+                         {
+                             "id":  "w028",
+                             "name":  "Bulgarian Split Squat",
+                             "muscle_group":  "Legs",
+                             "sets":  4,
+                             "reps":  "10 each side",
+                             "rest_seconds":  75,
+                             "calories_per_set":  10,
+                             "instructions":  [
+                                                  "Set up your body alignment for Bulgarian Split Squat with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Dumbbells",
+                             "video_placeholder":  "bulgarian_split_squat_demo"
+                         },
+                         {
+                             "id":  "w029",
+                             "name":  "Leg Press",
+                             "muscle_group":  "Legs",
+                             "sets":  4,
+                             "reps":  "10-12",
+                             "rest_seconds":  75,
+                             "calories_per_set":  13,
+                             "instructions":  [
+                                                  "Set up your body alignment for Leg Press with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Machine",
+                             "video_placeholder":  "leg_press_demo"
+                         },
+                         {
+                             "id":  "w030",
+                             "name":  "Standing Calf Raise",
+                             "muscle_group":  "Legs",
+                             "sets":  4,
+                             "reps":  "15",
+                             "rest_seconds":  75,
+                             "calories_per_set":  10,
+                             "instructions":  [
+                                                  "Set up your body alignment for Standing Calf Raise with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Machine",
+                             "video_placeholder":  "standing_calf_raise_demo"
+                         },
+                         {
+                             "id":  "w031",
+                             "name":  "Seated Shoulder Press",
+                             "muscle_group":  "Shoulders",
+                             "sets":  4,
+                             "reps":  "10-12",
+                             "rest_seconds":  75,
+                             "calories_per_set":  11,
+                             "instructions":  [
+                                                  "Set up your body alignment for Seated Shoulder Press with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Machine",
+                             "video_placeholder":  "seated_shoulder_press_demo"
+                         },
+                         {
+                             "id":  "w032",
+                             "name":  "Arnold Press",
+                             "muscle_group":  "Shoulders",
+                             "sets":  4,
+                             "reps":  "10",
+                             "rest_seconds":  75,
+                             "calories_per_set":  12,
+                             "instructions":  [
+                                                  "Set up your body alignment for Arnold Press with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Dumbbells",
+                             "video_placeholder":  "arnold_press_demo"
+                         },
+                         {
+                             "id":  "w033",
+                             "name":  "Face Pull",
+                             "muscle_group":  "Shoulders",
+                             "sets":  4,
+                             "reps":  "12-15",
+                             "rest_seconds":  75,
+                             "calories_per_set":  9,
+                             "instructions":  [
+                                                  "Set up your body alignment for Face Pull with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Machine",
+                             "video_placeholder":  "face_pull_demo"
+                         },
+                         {
+                             "id":  "w034",
+                             "name":  "Skull Crusher",
+                             "muscle_group":  "Arms",
+                             "sets":  4,
+                             "reps":  "10-12",
+                             "rest_seconds":  75,
+                             "calories_per_set":  12,
+                             "instructions":  [
+                                                  "Set up your body alignment for Skull Crusher with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Barbell",
+                             "video_placeholder":  "skull_crusher_demo"
+                         },
+                         {
+                             "id":  "w035",
+                             "name":  "Hammer Curl",
+                             "muscle_group":  "Arms",
+                             "sets":  4,
+                             "reps":  "10-12",
+                             "rest_seconds":  75,
+                             "calories_per_set":  8,
+                             "instructions":  [
+                                                  "Set up your body alignment for Hammer Curl with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Dumbbells",
+                             "video_placeholder":  "hammer_curl_demo"
+                         },
+                         {
+                             "id":  "w036",
+                             "name":  "Cable Triceps Pushdown",
+                             "muscle_group":  "Arms",
+                             "sets":  4,
+                             "reps":  "12",
+                             "rest_seconds":  75,
+                             "calories_per_set":  12,
+                             "instructions":  [
+                                                  "Set up your body alignment for Cable Triceps Pushdown with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Machine",
+                             "video_placeholder":  "cable_triceps_pushdown_demo"
+                         },
+                         {
+                             "id":  "w037",
+                             "name":  "Russian Twist",
+                             "muscle_group":  "Core",
+                             "sets":  4,
+                             "reps":  "20 reps",
+                             "rest_seconds":  75,
+                             "calories_per_set":  11,
+                             "instructions":  [
+                                                  "Set up your body alignment for Russian Twist with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "None",
+                             "video_placeholder":  "russian_twist_demo"
+                         },
+                         {
+                             "id":  "w038",
+                             "name":  "Hanging Knee Raise",
+                             "muscle_group":  "Core",
+                             "sets":  4,
+                             "reps":  "12",
+                             "rest_seconds":  75,
+                             "calories_per_set":  11,
+                             "instructions":  [
+                                                  "Set up your body alignment for Hanging Knee Raise with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Machine",
+                             "video_placeholder":  "hanging_knee_raise_demo"
+                         },
+                         {
+                             "id":  "w039",
+                             "name":  "Rowing Machine Sprint",
+                             "muscle_group":  "Cardio",
+                             "sets":  4,
+                             "reps":  "45 seconds",
+                             "rest_seconds":  75,
+                             "calories_per_set":  8,
+                             "instructions":  [
+                                                  "Set up your body alignment for Rowing Machine Sprint with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "Machine",
+                             "video_placeholder":  "rowing_machine_sprint_demo"
+                         },
+                         {
+                             "id":  "w040",
+                             "name":  "Burpee",
+                             "muscle_group":  "Cardio",
+                             "sets":  4,
+                             "reps":  "12",
+                             "rest_seconds":  75,
+                             "calories_per_set":  12,
+                             "instructions":  [
+                                                  "Set up your body alignment for Burpee with stable posture.",
+                                                  "Execute each rep with controlled tempo and full range of motion.",
+                                                  "Maintain steady breathing and engage your core throughout.",
+                                                  "Finish the set, rest for 75 seconds, and repeat for remaining sets."
+                                              ],
+                             "equipment":  "None",
+                             "video_placeholder":  "burpee_demo"
+                         }
+                     ],
+    "advanced":  [
+                     {
+                         "id":  "w041",
+                         "name":  "Weighted Push-Up",
+                         "muscle_group":  "Chest",
+                         "sets":  5,
+                         "reps":  "8-10",
+                         "rest_seconds":  90,
+                         "calories_per_set":  11,
+                         "instructions":  [
+                                              "Set up your body alignment for Weighted Push-Up with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "weighted_push_up_demo"
+                     },
+                     {
+                         "id":  "w042",
+                         "name":  "Barbell Incline Press",
+                         "muscle_group":  "Chest",
+                         "sets":  5,
+                         "reps":  "6-8",
+                         "rest_seconds":  90,
+                         "calories_per_set":  11,
+                         "instructions":  [
+                                              "Set up your body alignment for Barbell Incline Press with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Barbell",
+                         "video_placeholder":  "barbell_incline_press_demo"
+                     },
+                     {
+                         "id":  "w043",
+                         "name":  "Ring Dip",
+                         "muscle_group":  "Chest",
+                         "sets":  5,
+                         "reps":  "8-10",
+                         "rest_seconds":  90,
+                         "calories_per_set":  16,
+                         "instructions":  [
+                                              "Set up your body alignment for Ring Dip with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Machine",
+                         "video_placeholder":  "ring_dip_demo"
+                     },
+                     {
+                         "id":  "w044",
+                         "name":  "Deadlift",
+                         "muscle_group":  "Back",
+                         "sets":  5,
+                         "reps":  "5",
+                         "rest_seconds":  90,
+                         "calories_per_set":  13,
+                         "instructions":  [
+                                              "Set up your body alignment for Deadlift with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Barbell",
+                         "video_placeholder":  "deadlift_demo"
+                     },
+                     {
+                         "id":  "w045",
+                         "name":  "Pull-Up",
+                         "muscle_group":  "Back",
+                         "sets":  5,
+                         "reps":  "8-12",
+                         "rest_seconds":  90,
+                         "calories_per_set":  13,
+                         "instructions":  [
+                                              "Set up your body alignment for Pull-Up with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "pull_up_demo"
+                     },
+                     {
+                         "id":  "w046",
+                         "name":  "Pendlay Row",
+                         "muscle_group":  "Back",
+                         "sets":  5,
+                         "reps":  "6-8",
+                         "rest_seconds":  90,
+                         "calories_per_set":  14,
+                         "instructions":  [
+                                              "Set up your body alignment for Pendlay Row with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Barbell",
+                         "video_placeholder":  "pendlay_row_demo"
+                     },
+                     {
+                         "id":  "w047",
+                         "name":  "Back Squat",
+                         "muscle_group":  "Legs",
+                         "sets":  5,
+                         "reps":  "5-8",
+                         "rest_seconds":  90,
+                         "calories_per_set":  13,
+                         "instructions":  [
+                                              "Set up your body alignment for Back Squat with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Barbell",
+                         "video_placeholder":  "back_squat_demo"
+                     },
+                     {
+                         "id":  "w048",
+                         "name":  "Walking Barbell Lunge",
+                         "muscle_group":  "Legs",
+                         "sets":  5,
+                         "reps":  "10 each side",
+                         "rest_seconds":  90,
+                         "calories_per_set":  16,
+                         "instructions":  [
+                                              "Set up your body alignment for Walking Barbell Lunge with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Barbell",
+                         "video_placeholder":  "walking_barbell_lunge_demo"
+                     },
+                     {
+                         "id":  "w049",
+                         "name":  "Hip Thrust",
+                         "muscle_group":  "Legs",
+                         "sets":  5,
+                         "reps":  "8-10",
+                         "rest_seconds":  90,
+                         "calories_per_set":  11,
+                         "instructions":  [
+                                              "Set up your body alignment for Hip Thrust with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Barbell",
+                         "video_placeholder":  "hip_thrust_demo"
+                     },
+                     {
+                         "id":  "w050",
+                         "name":  "Pistol Squat",
+                         "muscle_group":  "Legs",
+                         "sets":  5,
+                         "reps":  "6 each side",
+                         "rest_seconds":  90,
+                         "calories_per_set":  11,
+                         "instructions":  [
+                                              "Set up your body alignment for Pistol Squat with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "pistol_squat_demo"
+                     },
+                     {
+                         "id":  "w051",
+                         "name":  "Push Press",
+                         "muscle_group":  "Shoulders",
+                         "sets":  5,
+                         "reps":  "6-8",
+                         "rest_seconds":  90,
+                         "calories_per_set":  12,
+                         "instructions":  [
+                                              "Set up your body alignment for Push Press with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Barbell",
+                         "video_placeholder":  "push_press_demo"
+                     },
+                     {
+                         "id":  "w052",
+                         "name":  "Upright Row",
+                         "muscle_group":  "Shoulders",
+                         "sets":  5,
+                         "reps":  "8-10",
+                         "rest_seconds":  90,
+                         "calories_per_set":  14,
+                         "instructions":  [
+                                              "Set up your body alignment for Upright Row with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Barbell",
+                         "video_placeholder":  "upright_row_demo"
+                     },
+                     {
+                         "id":  "w053",
+                         "name":  "Handstand Hold",
+                         "muscle_group":  "Shoulders",
+                         "sets":  5,
+                         "reps":  "30 seconds",
+                         "rest_seconds":  90,
+                         "calories_per_set":  12,
+                         "instructions":  [
+                                              "Set up your body alignment for Handstand Hold with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "handstand_hold_demo"
+                     },
+                     {
+                         "id":  "w054",
+                         "name":  "Close Grip Bench Press",
+                         "muscle_group":  "Arms",
+                         "sets":  5,
+                         "reps":  "8-10",
+                         "rest_seconds":  90,
+                         "calories_per_set":  12,
+                         "instructions":  [
+                                              "Set up your body alignment for Close Grip Bench Press with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Barbell",
+                         "video_placeholder":  "close_grip_bench_press_demo"
+                     },
+                     {
+                         "id":  "w055",
+                         "name":  "Preacher Curl",
+                         "muscle_group":  "Arms",
+                         "sets":  5,
+                         "reps":  "10",
+                         "rest_seconds":  90,
+                         "calories_per_set":  12,
+                         "instructions":  [
+                                              "Set up your body alignment for Preacher Curl with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Machine",
+                         "video_placeholder":  "preacher_curl_demo"
+                     },
+                     {
+                         "id":  "w056",
+                         "name":  "L-Sit Hold",
+                         "muscle_group":  "Core",
+                         "sets":  5,
+                         "reps":  "20 seconds",
+                         "rest_seconds":  90,
+                         "calories_per_set":  12,
+                         "instructions":  [
+                                              "Set up your body alignment for L-Sit Hold with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "l_sit_hold_demo"
+                     },
+                     {
+                         "id":  "w057",
+                         "name":  "Ab Wheel Rollout",
+                         "muscle_group":  "Core",
+                         "sets":  5,
+                         "reps":  "10-12",
+                         "rest_seconds":  90,
+                         "calories_per_set":  11,
+                         "instructions":  [
+                                              "Set up your body alignment for Ab Wheel Rollout with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "ab_wheel_rollout_demo"
+                     },
+                     {
+                         "id":  "w058",
+                         "name":  "Toes to Bar",
+                         "muscle_group":  "Core",
+                         "sets":  5,
+                         "reps":  "10",
+                         "rest_seconds":  90,
+                         "calories_per_set":  10,
+                         "instructions":  [
+                                              "Set up your body alignment for Toes to Bar with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "toes_to_bar_demo"
+                     },
+                     {
+                         "id":  "w059",
+                         "name":  "Sprint Intervals",
+                         "muscle_group":  "Cardio",
+                         "sets":  5,
+                         "reps":  "60 seconds",
+                         "rest_seconds":  90,
+                         "calories_per_set":  14,
+                         "instructions":  [
+                                              "Set up your body alignment for Sprint Intervals with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "None",
+                         "video_placeholder":  "sprint_intervals_demo"
+                     },
+                     {
+                         "id":  "w060",
+                         "name":  "Battle Ropes",
+                         "muscle_group":  "Cardio",
+                         "sets":  5,
+                         "reps":  "45 seconds",
+                         "rest_seconds":  90,
+                         "calories_per_set":  10,
+                         "instructions":  [
+                                              "Set up your body alignment for Battle Ropes with stable posture.",
+                                              "Execute each rep with controlled tempo and full range of motion.",
+                                              "Maintain steady breathing and engage your core throughout.",
+                                              "Finish the set, rest for 90 seconds, and repeat for remaining sets."
+                                          ],
+                         "equipment":  "Machine",
+                         "video_placeholder":  "battle_ropes_demo"
+                     }
+                 ]
+}

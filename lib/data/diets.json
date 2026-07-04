@@ -1,0 +1,1457 @@
+﻿[
+    {
+        "goal":  "weight_loss",
+        "daily_calories_target":  1600,
+        "meal_plan":  {
+                          "breakfast":  [
+                                            {
+                                                "name":  "Oats with banana",
+                                                "calories":  320,
+                                                "prep_time_minutes":  10,
+                                                "is_vegetarian":  true,
+                                                "macro_split":  {
+                                                                    "protein":  12,
+                                                                    "carbs":  58,
+                                                                    "fat":  6
+                                                                }
+                                            },
+                                            {
+                                                "name":  "Moong chilla with mint chutney",
+                                                "calories":  290,
+                                                "prep_time_minutes":  15,
+                                                "is_vegetarian":  true,
+                                                "macro_split":  {
+                                                                    "protein":  18,
+                                                                    "carbs":  36,
+                                                                    "fat":  8
+                                                                }
+                                            }
+                                        ],
+                          "lunch":  [
+                                        {
+                                            "name":  "Rajma with brown rice",
+                                            "calories":  430,
+                                            "prep_time_minutes":  20,
+                                            "is_vegetarian":  true,
+                                            "macro_split":  {
+                                                                "protein":  18,
+                                                                "carbs":  62,
+                                                                "fat":  9
+                                                            }
+                                        }
+                                    ],
+                          "dinner":  [
+                                         {
+                                             "name":  "Paneer salad bowl",
+                                             "calories":  360,
+                                             "prep_time_minutes":  12,
+                                             "is_vegetarian":  true,
+                                             "macro_split":  {
+                                                                 "protein":  26,
+                                                                 "carbs":  18,
+                                                                 "fat":  16
+                                                             }
+                                         }
+                                     ],
+                          "snacks":  [
+                                         {
+                                             "name":  "Buttermilk + roasted chana",
+                                             "calories":  150,
+                                             "prep_time_minutes":  5,
+                                             "is_vegetarian":  true,
+                                             "macro_split":  {
+                                                                 "protein":  8,
+                                                                 "carbs":  20,
+                                                                 "fat":  3
+                                                             }
+                                         },
+                                         {
+                                             "name":  "Apple with peanut butter",
+                                             "calories":  210,
+                                             "prep_time_minutes":  3,
+                                             "is_vegetarian":  true,
+                                             "macro_split":  {
+                                                                 "protein":  5,
+                                                                 "carbs":  24,
+                                                                 "fat":  9
+                                                             }
+                                         }
+                                     ]
+                      },
+        "recipes":  [
+                        {
+                            "id":  "r001",
+                            "name":  "Masoor Dal",
+                            "calories_per_serving":  180,
+                            "servings":  2,
+                            "prep_time":  10,
+                            "cook_time":  20,
+                            "ingredients":  [
+                                                "100g masoor dal",
+                                                "1 medium onion",
+                                                "2 tomatoes",
+                                                "1 tsp cumin",
+                                                "salt to taste",
+                                                "2 tsp oil"
+                                            ],
+                            "steps":  [
+                                          "Wash and soak dal for 10 minutes",
+                                          "Heat oil in pressure cooker and add cumin seeds",
+                                          "Add onion and saute until golden",
+                                          "Add tomatoes and cook until soft",
+                                          "Add dal with 2 cups water and pressure cook 3 whistles",
+                                          "Season with salt and serve hot"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "High-Protein",
+                                         "Vegan"
+                                     ]
+                        },
+                        {
+                            "id":  "r002",
+                            "name":  "Paneer Bhurji",
+                            "calories_per_serving":  260,
+                            "servings":  2,
+                            "prep_time":  10,
+                            "cook_time":  12,
+                            "ingredients":  [
+                                                "200g paneer",
+                                                "1 onion",
+                                                "1 tomato",
+                                                "green chili",
+                                                "1 tsp oil",
+                                                "spices"
+                                            ],
+                            "steps":  [
+                                          "Crumble paneer",
+                                          "Saute onion and chili",
+                                          "Add tomato and spices",
+                                          "Stir in paneer for 3 minutes",
+                                          "Garnish and serve"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Vegetarian",
+                                         "Protein"
+                                     ]
+                        },
+                        {
+                            "id":  "r003",
+                            "name":  "Chana Salad Bowl",
+                            "calories_per_serving":  220,
+                            "servings":  2,
+                            "prep_time":  15,
+                            "cook_time":  0,
+                            "ingredients":  [
+                                                "1 cup boiled chickpeas",
+                                                "cucumber",
+                                                "tomato",
+                                                "onion",
+                                                "lemon juice",
+                                                "salt and pepper"
+                                            ],
+                            "steps":  [
+                                          "Combine chopped vegetables in a bowl",
+                                          "Add boiled chickpeas",
+                                          "Season with lemon, salt, and pepper",
+                                          "Toss and chill before serving"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Vegan",
+                                         "High-Fiber"
+                                     ]
+                        },
+                        {
+                            "id":  "r004",
+                            "name":  "Chicken Tikka Bowl",
+                            "calories_per_serving":  320,
+                            "servings":  2,
+                            "prep_time":  20,
+                            "cook_time":  18,
+                            "ingredients":  [
+                                                "250g chicken breast",
+                                                "hung curd",
+                                                "ginger garlic paste",
+                                                "spices",
+                                                "bell peppers",
+                                                "onion"
+                                            ],
+                            "steps":  [
+                                          "Marinate chicken with curd and spices",
+                                          "Skewer with vegetables",
+                                          "Grill until cooked through",
+                                          "Serve with mint chutney"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "High-Protein",
+                                         "Non-Veg"
+                                     ]
+                        },
+                        {
+                            "id":  "r005",
+                            "name":  "Vegetable Oats Upma",
+                            "calories_per_serving":  240,
+                            "servings":  2,
+                            "prep_time":  8,
+                            "cook_time":  12,
+                            "ingredients":  [
+                                                "1 cup oats",
+                                                "mixed vegetables",
+                                                "mustard seeds",
+                                                "curry leaves",
+                                                "1 tsp oil",
+                                                "salt"
+                                            ],
+                            "steps":  [
+                                          "Dry roast oats",
+                                          "Saute mustard and curry leaves",
+                                          "Add vegetables and cook briefly",
+                                          "Add oats and water then simmer"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Weight-Loss",
+                                         "Vegetarian"
+                                     ]
+                        },
+                        {
+                            "id":  "r006",
+                            "name":  "Egg Curry Light",
+                            "calories_per_serving":  210,
+                            "servings":  3,
+                            "prep_time":  10,
+                            "cook_time":  18,
+                            "ingredients":  [
+                                                "5 boiled eggs",
+                                                "onion",
+                                                "tomato puree",
+                                                "ginger garlic paste",
+                                                "spices",
+                                                "1 tbsp oil"
+                                            ],
+                            "steps":  [
+                                          "Boil and peel eggs",
+                                          "Prepare onion tomato gravy",
+                                          "Add spices and simmer",
+                                          "Add eggs and cook 5 minutes"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Protein",
+                                         "Non-Veg"
+                                     ]
+                        },
+                        {
+                            "id":  "r007",
+                            "name":  "Palak Paneer Lite",
+                            "calories_per_serving":  230,
+                            "servings":  3,
+                            "prep_time":  12,
+                            "cook_time":  20,
+                            "ingredients":  [
+                                                "250g spinach",
+                                                "150g paneer",
+                                                "onion",
+                                                "garlic",
+                                                "spices",
+                                                "1 tsp ghee"
+                                            ],
+                            "steps":  [
+                                          "Blanch and blend spinach",
+                                          "Saute onion garlic",
+                                          "Add spinach puree and spices",
+                                          "Add paneer cubes and simmer"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Vegetarian",
+                                         "Iron-Rich"
+                                     ]
+                        },
+                        {
+                            "id":  "r008",
+                            "name":  "Moong Dal Chilla",
+                            "calories_per_serving":  170,
+                            "servings":  3,
+                            "prep_time":  20,
+                            "cook_time":  12,
+                            "ingredients":  [
+                                                "1 cup soaked moong dal",
+                                                "ginger",
+                                                "green chili",
+                                                "salt",
+                                                "onion"
+                                            ],
+                            "steps":  [
+                                          "Blend soaked dal into batter",
+                                          "Add chopped onion and seasoning",
+                                          "Spread on hot pan",
+                                          "Cook both sides golden"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "High-Protein",
+                                         "Vegan"
+                                     ]
+                        },
+                        {
+                            "id":  "r009",
+                            "name":  "Grilled Fish with Lemon",
+                            "calories_per_serving":  280,
+                            "servings":  2,
+                            "prep_time":  15,
+                            "cook_time":  15,
+                            "ingredients":  [
+                                                "200g fish fillet",
+                                                "lemon juice",
+                                                "pepper",
+                                                "salt",
+                                                "olive oil"
+                                            ],
+                            "steps":  [
+                                          "Marinate fish with lemon and spices",
+                                          "Heat grill pan",
+                                          "Cook fish both sides until flaky",
+                                          "Serve with salad"
+                                      ],
+                            "tags":  [
+                                         "High-Protein",
+                                         "Non-Veg",
+                                         "Low-Carb"
+                                     ]
+                        },
+                        {
+                            "id":  "r010",
+                            "name":  "Quinoa Veg Khichdi",
+                            "calories_per_serving":  250,
+                            "servings":  3,
+                            "prep_time":  10,
+                            "cook_time":  18,
+                            "ingredients":  [
+                                                "1 cup quinoa",
+                                                "mixed vegetables",
+                                                "cumin",
+                                                "turmeric",
+                                                "salt",
+                                                "1 tsp oil"
+                                            ],
+                            "steps":  [
+                                          "Rinse quinoa thoroughly",
+                                          "Saute cumin and vegetables",
+                                          "Add quinoa and water",
+                                          "Pressure cook for 2 whistles"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Vegan",
+                                         "Balanced"
+                                     ]
+                        },
+                        {
+                            "id":  "r011",
+                            "name":  "Tofu Stir Fry",
+                            "calories_per_serving":  230,
+                            "servings":  2,
+                            "prep_time":  12,
+                            "cook_time":  10,
+                            "ingredients":  [
+                                                "200g tofu",
+                                                "broccoli",
+                                                "bell peppers",
+                                                "soy sauce",
+                                                "garlic",
+                                                "sesame seeds"
+                                            ],
+                            "steps":  [
+                                          "Press and cube tofu",
+                                          "Stir fry garlic and vegetables",
+                                          "Add tofu and sauce",
+                                          "Finish with sesame seeds"
+                                      ],
+                            "tags":  [
+                                         "Vegan",
+                                         "High-Protein",
+                                         "Quick"
+                                     ]
+                        },
+                        {
+                            "id":  "r012",
+                            "name":  "Greek Yogurt Fruit Bowl",
+                            "calories_per_serving":  190,
+                            "servings":  1,
+                            "prep_time":  5,
+                            "cook_time":  0,
+                            "ingredients":  [
+                                                "200g greek yogurt",
+                                                "mixed berries",
+                                                "banana slices",
+                                                "chia seeds"
+                                            ],
+                            "steps":  [
+                                          "Add yogurt to bowl",
+                                          "Top with fruit",
+                                          "Sprinkle chia seeds and serve"
+                                      ],
+                            "tags":  [
+                                         "Breakfast",
+                                         "High-Protein",
+                                         "Vegetarian"
+                                     ]
+                        },
+                        {
+                            "id":  "r013",
+                            "name":  "Rajma Masala",
+                            "calories_per_serving":  240,
+                            "servings":  3,
+                            "prep_time":  15,
+                            "cook_time":  25,
+                            "ingredients":  [
+                                                "1 cup soaked rajma",
+                                                "onion",
+                                                "tomato puree",
+                                                "ginger garlic",
+                                                "spices",
+                                                "1 tbsp oil"
+                                            ],
+                            "steps":  [
+                                          "Pressure cook rajma until soft",
+                                          "Saute onion and ginger garlic",
+                                          "Add tomato puree and spices",
+                                          "Combine with rajma and simmer"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Vegan",
+                                         "High-Fiber"
+                                     ]
+                        },
+                        {
+                            "id":  "r014",
+                            "name":  "Chicken Oats Cutlet",
+                            "calories_per_serving":  260,
+                            "servings":  3,
+                            "prep_time":  20,
+                            "cook_time":  15,
+                            "ingredients":  [
+                                                "200g minced chicken",
+                                                "1/2 cup oats",
+                                                "onion",
+                                                "coriander",
+                                                "spices",
+                                                "1 tsp oil"
+                                            ],
+                            "steps":  [
+                                          "Mix chicken with oats and spices",
+                                          "Shape into patties",
+                                          "Pan sear on low oil",
+                                          "Serve with yogurt dip"
+                                      ],
+                            "tags":  [
+                                         "High-Protein",
+                                         "Indian",
+                                         "Non-Veg"
+                                     ]
+                        },
+                        {
+                            "id":  "r015",
+                            "name":  "Vegetable Soup",
+                            "calories_per_serving":  120,
+                            "servings":  2,
+                            "prep_time":  10,
+                            "cook_time":  18,
+                            "ingredients":  [
+                                                "carrot",
+                                                "beans",
+                                                "cabbage",
+                                                "garlic",
+                                                "pepper",
+                                                "salt"
+                                            ],
+                            "steps":  [
+                                          "Chop all vegetables finely",
+                                          "Saute garlic lightly",
+                                          "Add vegetables and water",
+                                          "Simmer until tender and season"
+                                      ],
+                            "tags":  [
+                                         "Low-Calorie",
+                                         "Vegan",
+                                         "Recovery"
+                                     ]
+                        }
+                    ]
+    },
+    {
+        "goal":  "muscle_gain",
+        "daily_calories_target":  2600,
+        "meal_plan":  {
+                          "breakfast":  [
+                                            {
+                                                "name":  "Paneer paratha with curd",
+                                                "calories":  540,
+                                                "prep_time_minutes":  20,
+                                                "is_vegetarian":  true,
+                                                "macro_split":  {
+                                                                    "protein":  25,
+                                                                    "carbs":  62,
+                                                                    "fat":  20
+                                                                }
+                                            },
+                                            {
+                                                "name":  "Egg omelette with toast",
+                                                "calories":  460,
+                                                "prep_time_minutes":  12,
+                                                "is_vegetarian":  false,
+                                                "macro_split":  {
+                                                                    "protein":  30,
+                                                                    "carbs":  30,
+                                                                    "fat":  18
+                                                                }
+                                            }
+                                        ],
+                          "lunch":  [
+                                        {
+                                            "name":  "Chicken biryani with raita",
+                                            "calories":  700,
+                                            "prep_time_minutes":  30,
+                                            "is_vegetarian":  false,
+                                            "macro_split":  {
+                                                                "protein":  36,
+                                                                "carbs":  78,
+                                                                "fat":  24
+                                                            }
+                                        }
+                                    ],
+                          "dinner":  [
+                                         {
+                                             "name":  "Grilled fish with quinoa",
+                                             "calories":  580,
+                                             "prep_time_minutes":  25,
+                                             "is_vegetarian":  false,
+                                             "macro_split":  {
+                                                                 "protein":  42,
+                                                                 "carbs":  48,
+                                                                 "fat":  18
+                                                             }
+                                         }
+                                     ],
+                          "snacks":  [
+                                         {
+                                             "name":  "Banana peanut smoothie",
+                                             "calories":  340,
+                                             "prep_time_minutes":  6,
+                                             "is_vegetarian":  true,
+                                             "macro_split":  {
+                                                                 "protein":  14,
+                                                                 "carbs":  46,
+                                                                 "fat":  10
+                                                             }
+                                         },
+                                         {
+                                             "name":  "Trail mix + yogurt",
+                                             "calories":  280,
+                                             "prep_time_minutes":  2,
+                                             "is_vegetarian":  true,
+                                             "macro_split":  {
+                                                                 "protein":  12,
+                                                                 "carbs":  24,
+                                                                 "fat":  14
+                                                             }
+                                         }
+                                     ]
+                      },
+        "recipes":  [
+                        {
+                            "id":  "r001",
+                            "name":  "Masoor Dal",
+                            "calories_per_serving":  180,
+                            "servings":  2,
+                            "prep_time":  10,
+                            "cook_time":  20,
+                            "ingredients":  [
+                                                "100g masoor dal",
+                                                "1 medium onion",
+                                                "2 tomatoes",
+                                                "1 tsp cumin",
+                                                "salt to taste",
+                                                "2 tsp oil"
+                                            ],
+                            "steps":  [
+                                          "Wash and soak dal for 10 minutes",
+                                          "Heat oil in pressure cooker and add cumin seeds",
+                                          "Add onion and saute until golden",
+                                          "Add tomatoes and cook until soft",
+                                          "Add dal with 2 cups water and pressure cook 3 whistles",
+                                          "Season with salt and serve hot"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "High-Protein",
+                                         "Vegan"
+                                     ]
+                        },
+                        {
+                            "id":  "r002",
+                            "name":  "Paneer Bhurji",
+                            "calories_per_serving":  260,
+                            "servings":  2,
+                            "prep_time":  10,
+                            "cook_time":  12,
+                            "ingredients":  [
+                                                "200g paneer",
+                                                "1 onion",
+                                                "1 tomato",
+                                                "green chili",
+                                                "1 tsp oil",
+                                                "spices"
+                                            ],
+                            "steps":  [
+                                          "Crumble paneer",
+                                          "Saute onion and chili",
+                                          "Add tomato and spices",
+                                          "Stir in paneer for 3 minutes",
+                                          "Garnish and serve"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Vegetarian",
+                                         "Protein"
+                                     ]
+                        },
+                        {
+                            "id":  "r003",
+                            "name":  "Chana Salad Bowl",
+                            "calories_per_serving":  220,
+                            "servings":  2,
+                            "prep_time":  15,
+                            "cook_time":  0,
+                            "ingredients":  [
+                                                "1 cup boiled chickpeas",
+                                                "cucumber",
+                                                "tomato",
+                                                "onion",
+                                                "lemon juice",
+                                                "salt and pepper"
+                                            ],
+                            "steps":  [
+                                          "Combine chopped vegetables in a bowl",
+                                          "Add boiled chickpeas",
+                                          "Season with lemon, salt, and pepper",
+                                          "Toss and chill before serving"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Vegan",
+                                         "High-Fiber"
+                                     ]
+                        },
+                        {
+                            "id":  "r004",
+                            "name":  "Chicken Tikka Bowl",
+                            "calories_per_serving":  320,
+                            "servings":  2,
+                            "prep_time":  20,
+                            "cook_time":  18,
+                            "ingredients":  [
+                                                "250g chicken breast",
+                                                "hung curd",
+                                                "ginger garlic paste",
+                                                "spices",
+                                                "bell peppers",
+                                                "onion"
+                                            ],
+                            "steps":  [
+                                          "Marinate chicken with curd and spices",
+                                          "Skewer with vegetables",
+                                          "Grill until cooked through",
+                                          "Serve with mint chutney"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "High-Protein",
+                                         "Non-Veg"
+                                     ]
+                        },
+                        {
+                            "id":  "r005",
+                            "name":  "Vegetable Oats Upma",
+                            "calories_per_serving":  240,
+                            "servings":  2,
+                            "prep_time":  8,
+                            "cook_time":  12,
+                            "ingredients":  [
+                                                "1 cup oats",
+                                                "mixed vegetables",
+                                                "mustard seeds",
+                                                "curry leaves",
+                                                "1 tsp oil",
+                                                "salt"
+                                            ],
+                            "steps":  [
+                                          "Dry roast oats",
+                                          "Saute mustard and curry leaves",
+                                          "Add vegetables and cook briefly",
+                                          "Add oats and water then simmer"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Weight-Loss",
+                                         "Vegetarian"
+                                     ]
+                        },
+                        {
+                            "id":  "r006",
+                            "name":  "Egg Curry Light",
+                            "calories_per_serving":  210,
+                            "servings":  3,
+                            "prep_time":  10,
+                            "cook_time":  18,
+                            "ingredients":  [
+                                                "5 boiled eggs",
+                                                "onion",
+                                                "tomato puree",
+                                                "ginger garlic paste",
+                                                "spices",
+                                                "1 tbsp oil"
+                                            ],
+                            "steps":  [
+                                          "Boil and peel eggs",
+                                          "Prepare onion tomato gravy",
+                                          "Add spices and simmer",
+                                          "Add eggs and cook 5 minutes"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Protein",
+                                         "Non-Veg"
+                                     ]
+                        },
+                        {
+                            "id":  "r007",
+                            "name":  "Palak Paneer Lite",
+                            "calories_per_serving":  230,
+                            "servings":  3,
+                            "prep_time":  12,
+                            "cook_time":  20,
+                            "ingredients":  [
+                                                "250g spinach",
+                                                "150g paneer",
+                                                "onion",
+                                                "garlic",
+                                                "spices",
+                                                "1 tsp ghee"
+                                            ],
+                            "steps":  [
+                                          "Blanch and blend spinach",
+                                          "Saute onion garlic",
+                                          "Add spinach puree and spices",
+                                          "Add paneer cubes and simmer"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Vegetarian",
+                                         "Iron-Rich"
+                                     ]
+                        },
+                        {
+                            "id":  "r008",
+                            "name":  "Moong Dal Chilla",
+                            "calories_per_serving":  170,
+                            "servings":  3,
+                            "prep_time":  20,
+                            "cook_time":  12,
+                            "ingredients":  [
+                                                "1 cup soaked moong dal",
+                                                "ginger",
+                                                "green chili",
+                                                "salt",
+                                                "onion"
+                                            ],
+                            "steps":  [
+                                          "Blend soaked dal into batter",
+                                          "Add chopped onion and seasoning",
+                                          "Spread on hot pan",
+                                          "Cook both sides golden"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "High-Protein",
+                                         "Vegan"
+                                     ]
+                        },
+                        {
+                            "id":  "r009",
+                            "name":  "Grilled Fish with Lemon",
+                            "calories_per_serving":  280,
+                            "servings":  2,
+                            "prep_time":  15,
+                            "cook_time":  15,
+                            "ingredients":  [
+                                                "200g fish fillet",
+                                                "lemon juice",
+                                                "pepper",
+                                                "salt",
+                                                "olive oil"
+                                            ],
+                            "steps":  [
+                                          "Marinate fish with lemon and spices",
+                                          "Heat grill pan",
+                                          "Cook fish both sides until flaky",
+                                          "Serve with salad"
+                                      ],
+                            "tags":  [
+                                         "High-Protein",
+                                         "Non-Veg",
+                                         "Low-Carb"
+                                     ]
+                        },
+                        {
+                            "id":  "r010",
+                            "name":  "Quinoa Veg Khichdi",
+                            "calories_per_serving":  250,
+                            "servings":  3,
+                            "prep_time":  10,
+                            "cook_time":  18,
+                            "ingredients":  [
+                                                "1 cup quinoa",
+                                                "mixed vegetables",
+                                                "cumin",
+                                                "turmeric",
+                                                "salt",
+                                                "1 tsp oil"
+                                            ],
+                            "steps":  [
+                                          "Rinse quinoa thoroughly",
+                                          "Saute cumin and vegetables",
+                                          "Add quinoa and water",
+                                          "Pressure cook for 2 whistles"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Vegan",
+                                         "Balanced"
+                                     ]
+                        },
+                        {
+                            "id":  "r011",
+                            "name":  "Tofu Stir Fry",
+                            "calories_per_serving":  230,
+                            "servings":  2,
+                            "prep_time":  12,
+                            "cook_time":  10,
+                            "ingredients":  [
+                                                "200g tofu",
+                                                "broccoli",
+                                                "bell peppers",
+                                                "soy sauce",
+                                                "garlic",
+                                                "sesame seeds"
+                                            ],
+                            "steps":  [
+                                          "Press and cube tofu",
+                                          "Stir fry garlic and vegetables",
+                                          "Add tofu and sauce",
+                                          "Finish with sesame seeds"
+                                      ],
+                            "tags":  [
+                                         "Vegan",
+                                         "High-Protein",
+                                         "Quick"
+                                     ]
+                        },
+                        {
+                            "id":  "r012",
+                            "name":  "Greek Yogurt Fruit Bowl",
+                            "calories_per_serving":  190,
+                            "servings":  1,
+                            "prep_time":  5,
+                            "cook_time":  0,
+                            "ingredients":  [
+                                                "200g greek yogurt",
+                                                "mixed berries",
+                                                "banana slices",
+                                                "chia seeds"
+                                            ],
+                            "steps":  [
+                                          "Add yogurt to bowl",
+                                          "Top with fruit",
+                                          "Sprinkle chia seeds and serve"
+                                      ],
+                            "tags":  [
+                                         "Breakfast",
+                                         "High-Protein",
+                                         "Vegetarian"
+                                     ]
+                        },
+                        {
+                            "id":  "r013",
+                            "name":  "Rajma Masala",
+                            "calories_per_serving":  240,
+                            "servings":  3,
+                            "prep_time":  15,
+                            "cook_time":  25,
+                            "ingredients":  [
+                                                "1 cup soaked rajma",
+                                                "onion",
+                                                "tomato puree",
+                                                "ginger garlic",
+                                                "spices",
+                                                "1 tbsp oil"
+                                            ],
+                            "steps":  [
+                                          "Pressure cook rajma until soft",
+                                          "Saute onion and ginger garlic",
+                                          "Add tomato puree and spices",
+                                          "Combine with rajma and simmer"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Vegan",
+                                         "High-Fiber"
+                                     ]
+                        },
+                        {
+                            "id":  "r014",
+                            "name":  "Chicken Oats Cutlet",
+                            "calories_per_serving":  260,
+                            "servings":  3,
+                            "prep_time":  20,
+                            "cook_time":  15,
+                            "ingredients":  [
+                                                "200g minced chicken",
+                                                "1/2 cup oats",
+                                                "onion",
+                                                "coriander",
+                                                "spices",
+                                                "1 tsp oil"
+                                            ],
+                            "steps":  [
+                                          "Mix chicken with oats and spices",
+                                          "Shape into patties",
+                                          "Pan sear on low oil",
+                                          "Serve with yogurt dip"
+                                      ],
+                            "tags":  [
+                                         "High-Protein",
+                                         "Indian",
+                                         "Non-Veg"
+                                     ]
+                        },
+                        {
+                            "id":  "r015",
+                            "name":  "Vegetable Soup",
+                            "calories_per_serving":  120,
+                            "servings":  2,
+                            "prep_time":  10,
+                            "cook_time":  18,
+                            "ingredients":  [
+                                                "carrot",
+                                                "beans",
+                                                "cabbage",
+                                                "garlic",
+                                                "pepper",
+                                                "salt"
+                                            ],
+                            "steps":  [
+                                          "Chop all vegetables finely",
+                                          "Saute garlic lightly",
+                                          "Add vegetables and water",
+                                          "Simmer until tender and season"
+                                      ],
+                            "tags":  [
+                                         "Low-Calorie",
+                                         "Vegan",
+                                         "Recovery"
+                                     ]
+                        }
+                    ]
+    },
+    {
+        "goal":  "maintenance",
+        "daily_calories_target":  2100,
+        "meal_plan":  {
+                          "breakfast":  [
+                                            {
+                                                "name":  "Veg poha with sprouts",
+                                                "calories":  380,
+                                                "prep_time_minutes":  15,
+                                                "is_vegetarian":  true,
+                                                "macro_split":  {
+                                                                    "protein":  14,
+                                                                    "carbs":  58,
+                                                                    "fat":  8
+                                                                }
+                                            },
+                                            {
+                                                "name":  "Greek yogurt fruit bowl",
+                                                "calories":  300,
+                                                "prep_time_minutes":  5,
+                                                "is_vegetarian":  true,
+                                                "macro_split":  {
+                                                                    "protein":  18,
+                                                                    "carbs":  42,
+                                                                    "fat":  7
+                                                                }
+                                            }
+                                        ],
+                          "lunch":  [
+                                        {
+                                            "name":  "Dal, roti, mixed sabzi",
+                                            "calories":  520,
+                                            "prep_time_minutes":  25,
+                                            "is_vegetarian":  true,
+                                            "macro_split":  {
+                                                                "protein":  20,
+                                                                "carbs":  70,
+                                                                "fat":  14
+                                                            }
+                                        }
+                                    ],
+                          "dinner":  [
+                                         {
+                                             "name":  "Tofu stir fry with rice",
+                                             "calories":  480,
+                                             "prep_time_minutes":  20,
+                                             "is_vegetarian":  true,
+                                             "macro_split":  {
+                                                                 "protein":  24,
+                                                                 "carbs":  58,
+                                                                 "fat":  12
+                                                             }
+                                         }
+                                     ],
+                          "snacks":  [
+                                         {
+                                             "name":  "Coconut water + makhana",
+                                             "calories":  190,
+                                             "prep_time_minutes":  2,
+                                             "is_vegetarian":  true,
+                                             "macro_split":  {
+                                                                 "protein":  5,
+                                                                 "carbs":  28,
+                                                                 "fat":  4
+                                                             }
+                                         },
+                                         {
+                                             "name":  "Hummus with cucumber sticks",
+                                             "calories":  220,
+                                             "prep_time_minutes":  5,
+                                             "is_vegetarian":  true,
+                                             "macro_split":  {
+                                                                 "protein":  8,
+                                                                 "carbs":  20,
+                                                                 "fat":  10
+                                                             }
+                                         }
+                                     ]
+                      },
+        "recipes":  [
+                        {
+                            "id":  "r001",
+                            "name":  "Masoor Dal",
+                            "calories_per_serving":  180,
+                            "servings":  2,
+                            "prep_time":  10,
+                            "cook_time":  20,
+                            "ingredients":  [
+                                                "100g masoor dal",
+                                                "1 medium onion",
+                                                "2 tomatoes",
+                                                "1 tsp cumin",
+                                                "salt to taste",
+                                                "2 tsp oil"
+                                            ],
+                            "steps":  [
+                                          "Wash and soak dal for 10 minutes",
+                                          "Heat oil in pressure cooker and add cumin seeds",
+                                          "Add onion and saute until golden",
+                                          "Add tomatoes and cook until soft",
+                                          "Add dal with 2 cups water and pressure cook 3 whistles",
+                                          "Season with salt and serve hot"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "High-Protein",
+                                         "Vegan"
+                                     ]
+                        },
+                        {
+                            "id":  "r002",
+                            "name":  "Paneer Bhurji",
+                            "calories_per_serving":  260,
+                            "servings":  2,
+                            "prep_time":  10,
+                            "cook_time":  12,
+                            "ingredients":  [
+                                                "200g paneer",
+                                                "1 onion",
+                                                "1 tomato",
+                                                "green chili",
+                                                "1 tsp oil",
+                                                "spices"
+                                            ],
+                            "steps":  [
+                                          "Crumble paneer",
+                                          "Saute onion and chili",
+                                          "Add tomato and spices",
+                                          "Stir in paneer for 3 minutes",
+                                          "Garnish and serve"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Vegetarian",
+                                         "Protein"
+                                     ]
+                        },
+                        {
+                            "id":  "r003",
+                            "name":  "Chana Salad Bowl",
+                            "calories_per_serving":  220,
+                            "servings":  2,
+                            "prep_time":  15,
+                            "cook_time":  0,
+                            "ingredients":  [
+                                                "1 cup boiled chickpeas",
+                                                "cucumber",
+                                                "tomato",
+                                                "onion",
+                                                "lemon juice",
+                                                "salt and pepper"
+                                            ],
+                            "steps":  [
+                                          "Combine chopped vegetables in a bowl",
+                                          "Add boiled chickpeas",
+                                          "Season with lemon, salt, and pepper",
+                                          "Toss and chill before serving"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Vegan",
+                                         "High-Fiber"
+                                     ]
+                        },
+                        {
+                            "id":  "r004",
+                            "name":  "Chicken Tikka Bowl",
+                            "calories_per_serving":  320,
+                            "servings":  2,
+                            "prep_time":  20,
+                            "cook_time":  18,
+                            "ingredients":  [
+                                                "250g chicken breast",
+                                                "hung curd",
+                                                "ginger garlic paste",
+                                                "spices",
+                                                "bell peppers",
+                                                "onion"
+                                            ],
+                            "steps":  [
+                                          "Marinate chicken with curd and spices",
+                                          "Skewer with vegetables",
+                                          "Grill until cooked through",
+                                          "Serve with mint chutney"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "High-Protein",
+                                         "Non-Veg"
+                                     ]
+                        },
+                        {
+                            "id":  "r005",
+                            "name":  "Vegetable Oats Upma",
+                            "calories_per_serving":  240,
+                            "servings":  2,
+                            "prep_time":  8,
+                            "cook_time":  12,
+                            "ingredients":  [
+                                                "1 cup oats",
+                                                "mixed vegetables",
+                                                "mustard seeds",
+                                                "curry leaves",
+                                                "1 tsp oil",
+                                                "salt"
+                                            ],
+                            "steps":  [
+                                          "Dry roast oats",
+                                          "Saute mustard and curry leaves",
+                                          "Add vegetables and cook briefly",
+                                          "Add oats and water then simmer"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Weight-Loss",
+                                         "Vegetarian"
+                                     ]
+                        },
+                        {
+                            "id":  "r006",
+                            "name":  "Egg Curry Light",
+                            "calories_per_serving":  210,
+                            "servings":  3,
+                            "prep_time":  10,
+                            "cook_time":  18,
+                            "ingredients":  [
+                                                "5 boiled eggs",
+                                                "onion",
+                                                "tomato puree",
+                                                "ginger garlic paste",
+                                                "spices",
+                                                "1 tbsp oil"
+                                            ],
+                            "steps":  [
+                                          "Boil and peel eggs",
+                                          "Prepare onion tomato gravy",
+                                          "Add spices and simmer",
+                                          "Add eggs and cook 5 minutes"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Protein",
+                                         "Non-Veg"
+                                     ]
+                        },
+                        {
+                            "id":  "r007",
+                            "name":  "Palak Paneer Lite",
+                            "calories_per_serving":  230,
+                            "servings":  3,
+                            "prep_time":  12,
+                            "cook_time":  20,
+                            "ingredients":  [
+                                                "250g spinach",
+                                                "150g paneer",
+                                                "onion",
+                                                "garlic",
+                                                "spices",
+                                                "1 tsp ghee"
+                                            ],
+                            "steps":  [
+                                          "Blanch and blend spinach",
+                                          "Saute onion garlic",
+                                          "Add spinach puree and spices",
+                                          "Add paneer cubes and simmer"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Vegetarian",
+                                         "Iron-Rich"
+                                     ]
+                        },
+                        {
+                            "id":  "r008",
+                            "name":  "Moong Dal Chilla",
+                            "calories_per_serving":  170,
+                            "servings":  3,
+                            "prep_time":  20,
+                            "cook_time":  12,
+                            "ingredients":  [
+                                                "1 cup soaked moong dal",
+                                                "ginger",
+                                                "green chili",
+                                                "salt",
+                                                "onion"
+                                            ],
+                            "steps":  [
+                                          "Blend soaked dal into batter",
+                                          "Add chopped onion and seasoning",
+                                          "Spread on hot pan",
+                                          "Cook both sides golden"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "High-Protein",
+                                         "Vegan"
+                                     ]
+                        },
+                        {
+                            "id":  "r009",
+                            "name":  "Grilled Fish with Lemon",
+                            "calories_per_serving":  280,
+                            "servings":  2,
+                            "prep_time":  15,
+                            "cook_time":  15,
+                            "ingredients":  [
+                                                "200g fish fillet",
+                                                "lemon juice",
+                                                "pepper",
+                                                "salt",
+                                                "olive oil"
+                                            ],
+                            "steps":  [
+                                          "Marinate fish with lemon and spices",
+                                          "Heat grill pan",
+                                          "Cook fish both sides until flaky",
+                                          "Serve with salad"
+                                      ],
+                            "tags":  [
+                                         "High-Protein",
+                                         "Non-Veg",
+                                         "Low-Carb"
+                                     ]
+                        },
+                        {
+                            "id":  "r010",
+                            "name":  "Quinoa Veg Khichdi",
+                            "calories_per_serving":  250,
+                            "servings":  3,
+                            "prep_time":  10,
+                            "cook_time":  18,
+                            "ingredients":  [
+                                                "1 cup quinoa",
+                                                "mixed vegetables",
+                                                "cumin",
+                                                "turmeric",
+                                                "salt",
+                                                "1 tsp oil"
+                                            ],
+                            "steps":  [
+                                          "Rinse quinoa thoroughly",
+                                          "Saute cumin and vegetables",
+                                          "Add quinoa and water",
+                                          "Pressure cook for 2 whistles"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Vegan",
+                                         "Balanced"
+                                     ]
+                        },
+                        {
+                            "id":  "r011",
+                            "name":  "Tofu Stir Fry",
+                            "calories_per_serving":  230,
+                            "servings":  2,
+                            "prep_time":  12,
+                            "cook_time":  10,
+                            "ingredients":  [
+                                                "200g tofu",
+                                                "broccoli",
+                                                "bell peppers",
+                                                "soy sauce",
+                                                "garlic",
+                                                "sesame seeds"
+                                            ],
+                            "steps":  [
+                                          "Press and cube tofu",
+                                          "Stir fry garlic and vegetables",
+                                          "Add tofu and sauce",
+                                          "Finish with sesame seeds"
+                                      ],
+                            "tags":  [
+                                         "Vegan",
+                                         "High-Protein",
+                                         "Quick"
+                                     ]
+                        },
+                        {
+                            "id":  "r012",
+                            "name":  "Greek Yogurt Fruit Bowl",
+                            "calories_per_serving":  190,
+                            "servings":  1,
+                            "prep_time":  5,
+                            "cook_time":  0,
+                            "ingredients":  [
+                                                "200g greek yogurt",
+                                                "mixed berries",
+                                                "banana slices",
+                                                "chia seeds"
+                                            ],
+                            "steps":  [
+                                          "Add yogurt to bowl",
+                                          "Top with fruit",
+                                          "Sprinkle chia seeds and serve"
+                                      ],
+                            "tags":  [
+                                         "Breakfast",
+                                         "High-Protein",
+                                         "Vegetarian"
+                                     ]
+                        },
+                        {
+                            "id":  "r013",
+                            "name":  "Rajma Masala",
+                            "calories_per_serving":  240,
+                            "servings":  3,
+                            "prep_time":  15,
+                            "cook_time":  25,
+                            "ingredients":  [
+                                                "1 cup soaked rajma",
+                                                "onion",
+                                                "tomato puree",
+                                                "ginger garlic",
+                                                "spices",
+                                                "1 tbsp oil"
+                                            ],
+                            "steps":  [
+                                          "Pressure cook rajma until soft",
+                                          "Saute onion and ginger garlic",
+                                          "Add tomato puree and spices",
+                                          "Combine with rajma and simmer"
+                                      ],
+                            "tags":  [
+                                         "Indian",
+                                         "Vegan",
+                                         "High-Fiber"
+                                     ]
+                        },
+                        {
+                            "id":  "r014",
+                            "name":  "Chicken Oats Cutlet",
+                            "calories_per_serving":  260,
+                            "servings":  3,
+                            "prep_time":  20,
+                            "cook_time":  15,
+                            "ingredients":  [
+                                                "200g minced chicken",
+                                                "1/2 cup oats",
+                                                "onion",
+                                                "coriander",
+                                                "spices",
+                                                "1 tsp oil"
+                                            ],
+                            "steps":  [
+                                          "Mix chicken with oats and spices",
+                                          "Shape into patties",
+                                          "Pan sear on low oil",
+                                          "Serve with yogurt dip"
+                                      ],
+                            "tags":  [
+                                         "High-Protein",
+                                         "Indian",
+                                         "Non-Veg"
+                                     ]
+                        },
+                        {
+                            "id":  "r015",
+                            "name":  "Vegetable Soup",
+                            "calories_per_serving":  120,
+                            "servings":  2,
+                            "prep_time":  10,
+                            "cook_time":  18,
+                            "ingredients":  [
+                                                "carrot",
+                                                "beans",
+                                                "cabbage",
+                                                "garlic",
+                                                "pepper",
+                                                "salt"
+                                            ],
+                            "steps":  [
+                                          "Chop all vegetables finely",
+                                          "Saute garlic lightly",
+                                          "Add vegetables and water",
+                                          "Simmer until tender and season"
+                                      ],
+                            "tags":  [
+                                         "Low-Calorie",
+                                         "Vegan",
+                                         "Recovery"
+                                     ]
+                        }
+                    ]
+    }
+]
